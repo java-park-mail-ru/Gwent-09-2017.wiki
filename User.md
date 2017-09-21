@@ -6,7 +6,7 @@ Registration new user in game.
 POST
 
 ### URL Format ###
-https://technogwent-api.herokuapp.com/api/join
+https://technogwent-api-010.herokuapp.com/api/join
 
 ### Example Request ###
 ```
@@ -45,13 +45,14 @@ Content-Type: application/json;charset=UTF-8
 
 ## Update user profile ##
 
-Update all user profile data (login, password, email).
+Update user profile data (password or/and email).
+Update login is not allowed. It must be the same.
 
 ### Method ###
 PUT
 
 ### URL Format ###
-https://technogwent-api.herokuapp.com/api/user
+https://technogwent-api-010.herokuapp.com/api/user
 
 ### Example Request ###
 ```

@@ -6,7 +6,7 @@ Authorization new user in game.
 POST
 
 ### URL Format ###
-https://technogwent-api.herokuapp.com/api/auth
+https://technogwent-api-010.herokuapp.com/api/auth
 
 ### Example Request ###
 ```
@@ -49,7 +49,7 @@ Get profile of authorized user
 GET
 
 ### URL Format ###
-https://technogwent-api.herokuapp.com/api/auth
+https://technogwent-api-010.herokuapp.com/api/auth
 
 ### Example Request ###
 ```
@@ -80,7 +80,7 @@ User logout from game.
 DELETE
 
 ### URL Format ###
-https://technogwent-api.herokuapp.com/api/auth
+https://technogwent-api-010.herokuapp.com/api/auth
 
 ### Example Request ###
 ```
